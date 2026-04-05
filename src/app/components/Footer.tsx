@@ -1,4 +1,5 @@
-import { FlaskConical, Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
+import logo from '../../../Public/Final.logo.ATX.jpg';
 
 export function Footer() {
   return (
@@ -14,22 +15,8 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div 
-                className="w-10 h-10 rounded-lg flex items-center justify-center border"
-                style={{ 
-                  background: 'rgba(15,138,157,0.1)',
-                  borderColor: 'rgba(27,170,191,0.3)'
-                }}
-              >
-                <FlaskConical className="w-6 h-6" style={{ color: 'var(--teal-light)' }} />
-              </div>
-              <div 
-                className="font-['Outfit'] font-bold text-lg"
-                style={{ color: 'var(--white)' }}
-              >
-                ATX Research
-              </div>
+            <div className="flex items-center mb-4">
+              <img src={logo} alt="ATX Research Peptides" className="h-[40px] w-auto object-contain" />
             </div>
             <p 
               className="text-sm leading-relaxed"
