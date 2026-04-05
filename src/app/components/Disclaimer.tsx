@@ -44,52 +44,52 @@ export function Disclaimer() {
           >
             <p className="text-lg leading-relaxed">
               <strong style={{ color: 'var(--dark-text)' }}>
-                All products sold by ATX Research Peptides are intended strictly for laboratory and research purposes only.
+                IMPORTANT LEGAL NOTICE – RESEARCH USE ONLY – NOT FOR HUMAN USE
               </strong>
             </p>
 
             <div 
-              className="p-4 rounded border-l-4"
+              className="p-6 rounded border-l-4"
               style={{ 
                 background: 'rgba(245, 158, 11, 0.08)',
                 borderColor: 'rgb(245, 158, 11)'
               }}
             >
-              <ul className="space-y-2 text-sm">
+              <p className="text-base leading-relaxed mb-4">
+                All compounds sold by ATX Research are intended <strong style={{ color: 'var(--dark-text)' }}>SOLELY for laboratory, scientific, and in-vitro research purposes</strong> by qualified professionals.
+              </p>
+              
+              <ul className="space-y-3 text-sm">
                 <li className="flex items-start gap-2">
-                  <span className="font-bold" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
+                  <span className="font-bold mt-0.5" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
                   <span>
-                    <strong>Not for human consumption.</strong> These products are designed exclusively for in vitro research.
+                    These products are <strong>NOT drugs, medications, supplements, nutraceuticals, or food products.</strong>
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="font-bold" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
+                  <span className="font-bold mt-0.5" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
                   <span>
-                    <strong>Not intended to diagnose, treat, cure, or prevent any disease.</strong> No medical claims are made.
+                    They have <strong>NOT been evaluated or approved by the FDA.</strong>
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="font-bold" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
+                  <span className="font-bold mt-0.5" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
                   <span>
-                    <strong>For qualified researchers only.</strong> Purchase indicates agreement to use products for research purposes only.
+                    <strong>NOT intended for use in humans or animals.</strong> Must NOT be used for self-administration.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="font-bold" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
+                  <span className="font-bold mt-0.5" style={{ color: 'rgb(245, 158, 11)' }}>•</span>
                   <span>
-                    <strong>Compliance required.</strong> Buyers are responsible for compliance with all applicable federal, state, and local regulations.
+                    By purchasing you confirm you are a qualified researcher operating in full compliance with all applicable laws. ATX Research assumes no liability for misuse.
                   </span>
                 </li>
               </ul>
-            </div>
 
-            <p 
-              className="text-sm italic pt-4"
-              style={{ color: 'var(--mid-gray)' }}
-            >
-              By purchasing from ATX Research Peptides, you acknowledge that you have read and understood this disclaimer 
-              and agree to use all products in accordance with applicable laws and regulations governing research materials.
-            </p>
+              <p className="mt-4 font-bold text-sm" style={{ color: 'rgb(245, 158, 11)' }}>
+                KEEP OUT OF REACH OF CHILDREN.
+              </p>
+            </div>
           </div>
         </div>
       </div>
