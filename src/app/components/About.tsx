@@ -1,9 +1,10 @@
 import { motion } from 'motion/react';
 import { MapPin, FlaskConical, FileCheck } from 'lucide-react';
+import aboutImage from '../../../Public/Final.web.imag.ATX.jpg';
 
 export function About() {
   return (
-    <section 
+    <section
       id="about"
       className="py-[5.5rem] px-8 scroll-mt-20"
       style={{ background: 'var(--white)' }}
@@ -19,15 +20,14 @@ export function About() {
             className="relative"
           >
             <div className="relative rounded-2xl overflow-hidden shadow-xl">
-              <img 
-                src="https://images.unsplash.com/photo-1760960067586-3999b9aae844?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzY2llbmNlJTIwbGFib3JhdG9yeSUyMGVxdWlwbWVudCUyMGNsZWFufGVufDF8fHx8MTc3NTM5Njk5NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              <img
+                src={aboutImage}
                 alt="Laboratory Equipment"
                 className="w-full h-[500px] object-cover"
               />
-              
+
             </div>
           </motion.div>
-
           {/* Content */}
           <motion.div
             initial={{ opacity: 0, x: 20 }}
